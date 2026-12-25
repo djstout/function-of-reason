@@ -34,7 +34,7 @@ print it. It is a companion to the series' *Process and Reality* and *Religion i
 | File | Description |
 |---|---|
 | [**EPUB**](https://github.com/djstout/function-of-reason/releases/latest/download/The.Function.of.Reason.epub) | For a phone, tablet or e-reader: Apple Books, KOReader, Kobo, Moon+ Reader, ReadEra, Thorium and others. This is the edition at its best: the Contents is linked and the page numbers work with your reader's "go to page". |
-| [**PDF**](https://github.com/djstout/function-of-reason/releases/latest/download/The.Function.of.Reason.pdf) | For a computer, or for printing: 57 pages at 6 × 9 inches, with every link working. |
+| [**PDF**](https://github.com/djstout/function-of-reason/releases/latest/download/The.Function.of.Reason.pdf) | For a computer, or for printing: 58 pages at 6 × 9 inches, with every link working. |
 | [**MOBI**](https://github.com/djstout/function-of-reason/releases/latest/download/The.Function.of.Reason.mobi) | For a Kindle: its web browser downloads this file straight to the Kindle (a Kindle's browser will not download an EPUB). It reads like the EPUB, with the same links. |
 
 ### The original book
